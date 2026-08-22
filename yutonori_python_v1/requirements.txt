@@ -1,0 +1,2 @@
+# No third-party package is required.
+# Tkinter is included with standard Python on Windows and macOS.
